@@ -1,0 +1,83 @@
+templates:
+  Director:
+    optional:
+      - trakt_list
+      - letterboxd_list
+      - imdb_list
+      - url_poster
+      - summary
+    trakt_list: <<trakt_list>>
+    letterboxd_list: <<letterboxd_list>>
+    imdb_list: <<imdb_list>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+#####################################
+#  Director Collection Templates   #
+#####################################
+collections:
+  Christopher Nolan:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/apocalypsor0/lists/christopher-nolan?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/378205
+      summary: A collection of films directed by Christopher Nolan, known for his mind-bending narratives, non-linear storytelling, and exploration of time, memory, and reality.
+
+  Quentin Tarantino:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/jamesaar/lists/tarantino?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/573564
+      summary: A collection of films directed by Quentin Tarantino, celebrated for his sharp dialogue, nonlinear narratives, and stylized violence that redefined modern cinema.
+
+  Steven Spielberg:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/poldek1/lists/steven-spielberg?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/585337
+      summary: A collection of films directed by Steven Spielberg, one of cinema's most influential filmmakers known for his masterful storytelling across adventure, drama, and science fiction.
+
+  Martin Scorsese:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/noyoublow/lists/martin-scorsese?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/508873
+      summary: A collection of films directed by Martin Scorsese, renowned for his gritty crime dramas, complex characters, and unflinching exploration of American culture and morality.
+
+  Denis Villeneuve:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/safadao/lists/director-denis-villeneuve?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/326124
+      summary: A collection of films directed by Denis Villeneuve, known for his atmospheric visual storytelling, cerebral science fiction, and emotionally powerful dramas.
+
+  Wes Anderson:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/arthur924/lists/wes-anderson?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/384333
+      summary: A collection of films directed by Wes Anderson, distinguished by his distinctive visual style, symmetrical compositions, quirky characters, and whimsical storytelling.
+
+  Stanley Kubrick:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/augusto_fellipe/lists/stanley-kubrick?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/615414
+      summary: A collection of films directed by Stanley Kubrick, a perfectionist auteur known for his meticulous craftsmanship, innovative cinematography, and thought-provoking explorations of human nature.
+
+  David Fincher:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/mawsa/lists/david-fincher?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/47439
+      summary: A collection of films directed by David Fincher, known for his dark, meticulously crafted thrillers that explore the psychological depths of obsession, manipulation, and corruption.
+
+  Alfred Hitchcock:
+    template:
+      name: Director
+      trakt_list: https://trakt.tv/users/bigturkey/lists/alfred-hitchcock?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/260922
+      summary: A collection of films directed by Alfred Hitchcock, the Master of Suspense, known for his pioneering techniques in thriller filmmaking and psychological manipulation of audiences.

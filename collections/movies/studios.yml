@@ -1,0 +1,90 @@
+templates:
+  Studio:
+    optional:
+      - trakt_list
+      - letterboxd_list
+      - imdb_list
+      - url_poster
+      - summary
+    trakt_list: <<trakt_list>>
+    letterboxd_list: <<letterboxd_list>>
+    imdb_list: <<imdb_list>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+#####################################
+#    Studio Collection Templates    #
+#####################################
+collections:
+  A24:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/fidel-cb/lists/a24?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/139297
+      summary: A collection of films from A24, an independent studio renowned for its bold, artistic, and thought-provoking cinema that pushes creative boundaries.
+
+  NEON:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/rizreflects/lists/neon-films?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/140344
+      summary: A collection of films from NEON, an innovative distributor known for championing daring, unconventional films that challenge traditional storytelling.
+
+  Studio Ghibli:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/asterlea/lists/studio-ghibli?sort=rank,desc
+      url_poster: https://theposterdb.com/api/assets/476268
+      summary: A collection of films from Studio Ghibli, the legendary Japanese animation studio known for its enchanting, hand-drawn animated films filled with wonder and environmental themes.
+
+  Searchlight Pictures:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/jimblackman/lists/searchlight-pictures-movies?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/361379
+      summary: A collection of films from Searchlight Pictures, a studio specializing in sophisticated, character-driven films that often garner critical acclaim and awards recognition.
+
+  Warner Brothers:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/amcgready/lists/warner-bros-productions?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/115237
+      summary: A collection of films from Warner Brothers, one of Hollywood's oldest and most iconic studios with a legacy spanning blockbusters, franchises, and classic cinema.
+
+  Focus Features:
+    template:
+      name: Studio
+      imdb_list: https://www.imdb.com/list/ls539861605/?sort=release_date%2Cdesc
+      url_poster: https://theposterdb.com/api/assets/197595
+      summary: A collection of films from Focus Features, a studio dedicated to producing and distributing prestige films with artistic merit and compelling narratives.
+
+  Pixar:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/asmobarki/lists/pixar?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/4767/view
+      summary: A collection of films from Pixar Animation Studios, the groundbreaking animation powerhouse known for emotionally resonant stories and cutting-edge computer animation.
+
+  MGM Studios:
+    template:
+      name: Studio
+      imdb_list: https://www.imdb.com/list/ls099404178/?sort=release_date%2Cdesc
+      url_poster: https://theposterdb.com/api/assets/116920
+      summary: A collection of films from MGM Studios, a historic Hollywood studio responsible for some of cinema's most legendary and beloved classics.
+
+  Universal:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/dtvabrand/lists/universal-pictures?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/196997
+      summary: A collection of films from Universal Pictures, one of the oldest and most enduring studios in Hollywood history with a rich catalog of diverse entertainment.
+
+  20th Century Fox:
+    template:
+      name: Studio
+      trakt_list: https://trakt.tv/users/mdatum/lists/fox?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/197590
+      summary: A collection of films from 20th Century Fox, a major studio with a storied history of producing iconic franchises and groundbreaking cinematic achievements.

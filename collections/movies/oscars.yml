@@ -1,0 +1,70 @@
+templates:
+  Oscar:
+    optional:
+      - trakt_list
+      - letterboxd_list
+      - imdb_list
+      - url_poster
+      - summary
+    trakt_list: <<trakt_list>>
+    letterboxd_list: <<letterboxd_list>>
+    imdb_list: <<imdb_list>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+
+#####################################
+#   Oscar Awards Collections        #
+#####################################
+collections:
+  Best Picture Winners:
+    template:
+      name: Oscar
+      trakt_list: https://trakt.tv/users/kingkearney/lists/oscars-best-picture?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/589966/view
+      summary: A collection of films that won the Academy Award for Best Picture, representing the pinnacle of cinematic achievement as recognized by the film industry.
+
+  # Best Director Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/fauxliege/lists/oscar-best-director?sort=released,desc
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID
+
+  # Best Actor Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/USERNAME/lists/LIST_NAME
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID
+
+  # Best Actress Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/USERNAME/lists/LIST_NAME
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID
+
+  # Best Supporting Actor Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/USERNAME/lists/LIST_NAME
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID
+
+  # Best Supporting Actress Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/USERNAME/lists/LIST_NAME
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID
+
+  # Best Cinematography Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/USERNAME/lists/LIST_NAME
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID
+
+  # Best Animated Feature Winners:
+  #   template:
+  #     name: Oscar
+  #     trakt_list: https://trakt.tv/users/USERNAME/lists/LIST_NAME
+  #     url_poster: https://theposterdb.com/api/assets/POSTER_ID

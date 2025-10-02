@@ -1,0 +1,592 @@
+templates:
+  Genre:
+    optional:
+      - url_poster
+      - summary
+    imdb_search:
+      type: movie
+      interests: <<interest>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+
+#####################################
+#   Genre Collection Templates      #
+#####################################
+collections:
+  Action:
+    template:
+      name: Genre
+      interest: action
+      url_poster: https://theposterdb.com/api/assets/69195
+      summary: High-octane films packed with explosive sequences, intense fight choreography, and adrenaline-pumping stunts that keep audiences on the edge of their seats.
+
+  Adventure:
+    template:
+      name: Genre
+      interest: adventure
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Exciting journeys and daring expeditions filled with discovery, danger, and heroic quests across exotic locations and uncharted territories.
+
+  Alien Invasion:
+    template:
+      name: Genre
+      interest: alien_invasion
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Thrilling sci-fi films depicting humanity's struggle against extraterrestrial threats and the fight for survival against alien forces.
+
+  Animal Adventure:
+    template:
+      name: Genre
+      interest: animal_adventure
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Heartwarming and exciting stories featuring animal protagonists on remarkable journeys and adventures.
+
+  Animation:
+    template:
+      name: Genre
+      interest: animation
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Imaginative animated films bringing stories to life through stunning artistry and creative visual storytelling for all ages.
+
+  Artificial Intelligence:
+    template:
+      name: Genre
+      interest: artificial_intelligence
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Thought-provoking films exploring the relationship between humanity and artificial intelligence, consciousness, and the future of technology.
+
+  Biography:
+    template:
+      name: Genre
+      interest: biography
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Compelling true stories of remarkable individuals whose lives, achievements, and struggles shaped history and culture.
+
+  Buddy Comedy:
+    template:
+      name: Genre
+      interest: buddy_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Hilarious comedies centered on the unlikely friendships and comedic chemistry between mismatched pairs navigating absurd situations.
+
+  Buddy Cop:
+    template:
+      name: Genre
+      interest: buddy_cop
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Action-packed police dramas featuring the dynamic partnerships and witty banter between mismatched law enforcement partners fighting crime.
+
+  Car Action:
+    template:
+      name: Genre
+      interest: car_action
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Adrenaline-fueled films featuring high-speed chases, precision driving, and automotive mayhem with spectacular vehicular stunts.
+
+  Classical Western:
+    template:
+      name: Genre
+      interest: classical_western
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Traditional Western films set in the Old West, featuring cowboys, outlaws, frontier justice, and the untamed American landscape.
+
+  Comedy:
+    template:
+      name: Genre
+      interest: comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: A collection of comedies ranging from slapstick to satire, designed to entertain and provoke laughter with witty dialogue and humorous situations.
+
+  Coming-of-Age:
+    template:
+      name: Genre
+      interest: coming_of_age
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Poignant stories capturing the transformative journey from youth to adulthood, exploring identity, growth, and self-discovery.
+
+  Conspiracy Thriller:
+    template:
+      name: Genre
+      interest: conspiracy_thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Gripping thrillers unraveling complex plots of deception, cover-ups, and shadowy organizations controlling world events.
+
+  Contemporary Western:
+    template:
+      name: Genre
+      interest: contemporary_western
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Modern Western tales set in contemporary times, preserving the genre's spirit while exploring current themes and settings.
+
+  Cop Drama:
+    template:
+      name: Genre
+      interest: cop_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Intense police dramas exploring the complexities of law enforcement, moral dilemmas, and the personal toll of fighting crime.
+
+  Cozy Mystery:
+    template:
+      name: Genre
+      interest: cozy_mystery
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Charming, lighthearted mysteries with amateur sleuths solving crimes in quaint settings without graphic violence or darkness.
+
+  Crime:
+    template:
+      name: Genre
+      interest: crime
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Gripping films centered on criminal activities, law enforcement, and the complex moral landscape of the criminal underworld.
+
+  Cyber Thriller:
+    template:
+      name: Genre
+      interest: cyber_thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: High-tech thrillers exploring hacking, digital warfare, and the dangerous intersection of technology and crime.
+
+  Cyberpunk:
+    template:
+      name: Genre
+      interest: cyberpunk
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Dystopian sci-fi featuring high-tech worlds, corporate control, cybernetic enhancements, and rebellious hackers in neon-soaked urban landscapes.
+
+  Dark Comedy:
+    template:
+      name: Genre
+      interest: dark_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Twisted comedies that find humor in taboo subjects, mortality, and the darker aspects of human nature with satirical edge.
+
+  Dark Fantasy:
+    template:
+      name: Genre
+      interest: dark_fantasy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Fantasy tales infused with horror elements, exploring darker themes, moral ambiguity, and the sinister side of magical worlds.
+
+  Dark Romance:
+    template:
+      name: Genre
+      interest: dark_romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Intense romantic stories exploring obsession, forbidden love, and passionate relationships with dangerous or morally complex themes.
+
+  Disaster:
+    template:
+      name: Genre
+      interest: disaster
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Spectacular films depicting catastrophic events and humanity's struggle for survival against natural disasters and large-scale destruction.
+
+  Docudrama:
+    template:
+      name: Genre
+      interest: docudrama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Dramatized portrayals of real events combining documentary factual accuracy with compelling narrative storytelling.
+
+  Documentary:
+    template:
+      name: Genre
+      interest: documentary
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Non-fiction films that explore real-world subjects, events, and people through investigative storytelling and factual narratives.
+
+  Drama:
+    template:
+      name: Genre
+      interest: drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Emotionally powerful films that explore the human condition through compelling character studies and thought-provoking narratives.
+
+  Drug Crime:
+    template:
+      name: Genre
+      interest: drug_crime
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Gritty crime films exploring the violent world of drug trafficking, cartels, and the war on drugs.
+
+  Dystopian Sci-Fi:
+    template:
+      name: Genre
+      interest: dystopian_sci_fi
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Bleak visions of the future depicting oppressive societies, totalitarian control, and humanity's struggle against authoritarian regimes.
+
+  Epic:
+    template:
+      name: Genre
+      interest: epic
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Grand-scale films featuring sweeping narratives, historical events, legendary heroes, and monumental stories told with cinematic spectacle.
+
+  Fairy Tale:
+    template:
+      name: Genre
+      interest: fairy_tale
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Magical stories of wonder, enchantment, and timeless tales featuring princes, princesses, and fantastical creatures.
+
+  Family:
+    template:
+      name: Genre
+      interest: family
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Wholesome entertainment suitable for all ages, celebrating family values, adventure, and heartwarming stories everyone can enjoy together.
+
+  Fantasy:
+    template:
+      name: Genre
+      interest: fantasy
+      url_poster: https://theposterdb.com/api/assets/69210
+      summary: Enchanting films filled with magic, mythical creatures, and epic quests set in fantastical worlds beyond imagination.
+
+  Farce:
+    template:
+      name: Genre
+      interest: farce
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Absurdly comedic films featuring improbable situations, mistaken identities, and exaggerated physical comedy with rapid-fire pacing.
+
+  Feel-Good Romance:
+    template:
+      name: Genre
+      interest: feel_good_romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Uplifting romantic stories that warm the heart with charming love stories, happy endings, and positive emotional experiences.
+
+  Film Noir:
+    template:
+      name: Genre
+      interest: film_noir
+      url_poster: https://theposterdb.com/api/assets/47380
+      summary: A collection of classic noir films featuring shadowy cinematography, morally ambiguous characters, femme fatales, and cynical crime stories from cinema's golden age.
+
+  Gangster:
+    template:
+      name: Genre
+      interest: gangster
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Crime dramas chronicling the rise and fall of mobsters, organized crime families, and the violent world of the criminal underworld.
+
+  Heist:
+    template:
+      name: Genre
+      interest: heist
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Clever crime films centered on elaborate robberies, master thieves, intricate plans, and high-stakes thefts executed with precision.
+
+  History:
+    template:
+      name: Genre
+      interest: history
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Historical films bringing pivotal moments, eras, and figures from the past to life with dramatic storytelling and period authenticity.
+
+  Holiday:
+    template:
+      name: Genre
+      interest: holiday
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Festive films celebrating holidays, seasonal traditions, and the spirit of special occasions throughout the year.
+
+  Holiday Animation:
+    template:
+      name: Genre
+      interest: holiday_animation
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Animated holiday classics and seasonal stories bringing joy and festive magic to viewers of all ages.
+
+  Holiday Family:
+    template:
+      name: Genre
+      interest: holiday_family
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Family-friendly holiday films perfect for celebrating seasonal traditions and creating warm memories together.
+
+  Horror:
+    template:
+      name: Genre
+      interest: horror
+      url_poster: https://theposterdb.com/api/assets/69213
+      summary: A spine-chilling collection of horror films designed to terrify, from supernatural scares to psychological terror and slasher classics.
+
+  Motorsport:
+    template:
+      name: Genre
+      interest: motorsport
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: High-speed films centered on racing, competitive driving, and the adrenaline-fueled world of professional motorsports.
+
+  Music:
+    template:
+      name: Genre
+      interest: music
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Films celebrating music, musicians, and the transformative power of sound, featuring performances and music-driven narratives.
+
+  Musical:
+    template:
+      name: Genre
+      interest: musical
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Song-and-dance spectaculars where characters express emotions and advance the story through musical numbers and choreography.
+
+  Mystery:
+    template:
+      name: Genre
+      interest: mystery
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Intriguing films that challenge viewers to solve puzzles, unravel secrets, and piece together clues alongside detective protagonists.
+
+  Period Drama:
+    template:
+      name: Genre
+      interest: period_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Elegant dramas set in historical periods, exploring romance, social dynamics, and human relationships in bygone eras.
+
+  Political Drama:
+    template:
+      name: Genre
+      interest: political_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Compelling stories of power, governance, and political intrigue exploring the complexities of leadership and government.
+
+  Political Thriller:
+    template:
+      name: Genre
+      interest: political_thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Suspenseful thrillers set in the world of politics, featuring espionage, corruption, and dangerous power games.
+
+  Quest:
+    template:
+      name: Genre
+      interest: quest
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Epic adventures following heroes on legendary journeys to find sacred objects, rescue captives, or fulfill destinies.
+
+  Psychological Drama:
+    template:
+      name: Genre
+      interest: psychological_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Intense character-driven dramas exploring mental states, emotional turmoil, and the complexities of the human psyche.
+
+  Psychological Horror:
+    template:
+      name: Genre
+      interest: psychological_horror
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Terrifying films that prey on the mind, creating fear through psychological manipulation, paranoia, and mental deterioration.
+
+  Psychological Thriller:
+    template:
+      name: Genre
+      interest: psychological_thriller
+      url_poster: https://theposterdb.com/api/assets/331952
+      summary: A collection of mind-bending thrillers that explore the complexities of the human psyche, blurring the lines between reality and perception.
+
+  Raunchy Comedy:
+    template:
+      name: Genre
+      interest: raunchy_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Irreverent, adult-oriented comedies filled with crude humor, sexual content, and outrageous situations designed to shock and amuse.
+
+  Romance:
+    template:
+      name: Genre
+      interest: romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Heartfelt films celebrating love in all its forms, from sweeping romantic epics to intimate stories of connection and relationships.
+
+  Romantic Comedy:
+    template:
+      name: Genre
+      interest: romantic_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Charming films blending romance and humor, featuring lovable characters navigating the comedic complications of relationships and love.
+
+  Satire:
+    template:
+      name: Genre
+      interest: satire
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Clever films using humor, irony, and exaggeration to critique and expose the absurdities of society, politics, and human behavior.
+
+  Sci-Fi:
+    template:
+      name: Genre
+      interest: sci_fi
+      url_poster: https://theposterdb.com/api/assets/69223
+      summary: Imaginative films exploring futuristic technology, space exploration, alternate realities, and the impact of science on humanity.
+
+  Serial Killer:
+    template:
+      name: Genre
+      interest: serial_killer
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Dark crime thrillers centered on serial murderers, the detectives hunting them, and the psychological cat-and-mouse games they play.
+
+  Short:
+    template:
+      name: Genre
+      interest: short
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Concise cinematic experiences telling complete stories in abbreviated formats, showcasing creative storytelling in limited runtime.
+
+  Slasher Horror:
+    template:
+      name: Genre
+      interest: slasher_horror
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Terrifying horror films featuring masked killers, gruesome murders, and suspenseful chases with high body counts.
+
+  Slice of Life:
+    template:
+      name: Genre
+      interest: slice_of_life
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Intimate films capturing everyday moments and ordinary experiences, finding beauty and meaning in the mundane aspects of daily living.
+
+  Space Sci-Fi:
+    template:
+      name: Genre
+      interest: space_sci_fi
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Science fiction adventures set among the stars, exploring space travel, alien encounters, and the vast mysteries of the cosmos.
+
+  Spaghetti Western:
+    template:
+      name: Genre
+      interest: spaghetti_western
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Stylized Italian-made Westerns featuring operatic violence, anti-heroes, iconic soundtracks, and gritty frontier tales.
+
+  Sport:
+    template:
+      name: Genre
+      interest: sport
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Inspiring films about athletic competition, underdog triumphs, and the dedication, teamwork, and personal sacrifice in sports.
+
+  Spy:
+    template:
+      name: Genre
+      interest: spy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Thrilling espionage tales featuring secret agents, international intrigue, covert operations, and high-stakes intelligence games.
+
+  Steampunk:
+    template:
+      name: Genre
+      interest: steampunk
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Retro-futuristic adventures blending Victorian aesthetics with steam-powered technology, airships, and imaginative alternate histories.
+
+  Superhero:
+    template:
+      name: Genre
+      interest: superhero
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Action-packed films featuring extraordinary individuals with superpowers fighting evil, protecting humanity, and saving the world.
+
+  Survival:
+    template:
+      name: Genre
+      interest: survival
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Gripping tales of human endurance against nature, hostile environments, and life-threatening situations testing the will to live.
+
+  Suspense Mystery:
+    template:
+      name: Genre
+      interest: suspense_mystery
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Nail-biting mysteries combining suspenseful tension with puzzle-solving detective work, keeping audiences guessing until the final reveal.
+
+  Teen Adventure:
+    template:
+      name: Genre
+      interest: teen_adventure
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Exciting adventures featuring teenage protagonists facing challenges, discovering themselves, and embarking on thrilling journeys.
+
+  Teen Comedy:
+    template:
+      name: Genre
+      interest: teen_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Hilarious comedies capturing the absurdities of adolescence, high school life, and the comedic trials of being a teenager.
+
+  Teen Drama:
+    template:
+      name: Genre
+      interest: teen_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Emotionally charged dramas exploring the intense challenges, relationships, and identity struggles of teenage years.
+
+  Teen Romance:
+    template:
+      name: Genre
+      interest: teen_romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Sweet and dramatic love stories centered on young romance, first loves, and the emotional rollercoaster of teenage relationships.
+
+  Thriller:
+    template:
+      name: Genre
+      interest: thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Pulse-pounding films designed to keep audiences in suspense with tension, danger, plot twists, and edge-of-your-seat excitement.
+
+  Time Travel:
+    template:
+      name: Genre
+      interest: time_travel
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Mind-bending sci-fi exploring temporal paradoxes, alternate timelines, and the consequences of journeying through time.
+
+  Tragedy:
+    template:
+      name: Genre
+      interest: tragedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Profound dramas depicting the downfall of protagonists, exploring themes of fate, suffering, and the human capacity for loss.
+
+  True Crime:
+    template:
+      name: Genre
+      interest: true_crime
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Compelling dramatizations of real criminal cases, investigations, and the true stories behind notorious crimes and criminals.
+
+  War:
+    template:
+      name: Genre
+      interest: war
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Powerful films depicting the brutality, heroism, and human cost of warfare across different eras and conflicts.
+
+  Whodunnit:
+    template:
+      name: Genre
+      interest: whodunnit
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Classic murder mysteries challenging viewers to identify the killer among a cast of suspects before the big reveal.
+
+  Zombie Horror:
+    template:
+      name: Genre
+      interest: zombie_horror
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Terrifying tales of the undead, zombie apocalypses, and humanity's desperate fight for survival against relentless hordes.

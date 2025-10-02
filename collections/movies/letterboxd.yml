@@ -1,0 +1,51 @@
+templates:
+  Letterboxd:
+    optional:
+      - letterboxd_list
+      - url_poster
+      - summary
+    letterboxd_list: <<letterboxd_list>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+#####################################
+#  Letterboxd Collection Templates #
+#####################################
+collections:
+  The City is a Character:
+    template:
+      name: Letterboxd
+      letterboxd_list: https://letterboxd.com/darrencb/list/the-city-is-a-character/
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: A collection of films where a city defines the film to the point where it becomes an integral character.
+
+  "Letterbox'd 100: Animation":
+    template:
+      name: Letterboxd
+      letterboxd_list: https://letterboxd.com/lifeasfiction/list/letterboxd-100-animation/
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: A curated collection of the top 100 animated films as selected by the Letterboxd community, showcasing the best in animated storytelling.
+
+  Anxiety Inducing Cinema:
+    template:
+      name: Letterboxd
+      letterboxd_list: https://letterboxd.com/juliendonkeyboi/list/anxiety-inducing-cinema/
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: Films that leave you visibly shaken; masterclasses in building tension that make you feel truly anxious for whatever is happening on screen.
+
+  A+ Color Palettes:
+    template:
+      name: Letterboxd
+      letterboxd_list: https://letterboxd.com/clairecao/list/movies-where-the-colour-grading-doesnt-look/
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: A collection of visually stunning films with exceptional color grading and cinematography that elevate the viewing experience through masterful use of color.
+
+  Movies To Watch With Jacob:
+    template:
+      name: Letterboxd
+      letterboxd_list: https://letterboxd.com/chanzero/list/movies-to-watch-with-jacob/
+      url_poster: https://cdn.myportfolio.com/23a427e49fcf87de6a4a2431e879b35a/e2c1f2b1-c353-4ff5-8e13-ea41e7a49af9_rw_3840.jpg?h=62710506432803b1cad8a8453914de23
+      summary: What it says on the tin.

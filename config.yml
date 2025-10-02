@@ -1,0 +1,233 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/kometa-team/kometa/nightly/json-schema/config-schema.json
+## Do not remove the above line
+
+##############################################################
+##                   Plex Configuration                     ##
+##############################################################
+
+plex:
+  url: http://plex:32400
+  token: <<PLEX_TOKEN>>
+  timeout: 60
+  db_cache: 40
+  clean_bundles: false
+  empty_trash: false
+  optimize: false
+  verify_ssl: true
+
+##############################################################
+##                   TMDb Configuration                     ##
+##############################################################
+
+tmdb:
+  apikey: <<TMDB_API_KEY>>
+  cache_expiration: 60
+  language: en
+  region:
+
+##############################################################
+##                  Library Configuration                   ##
+##############################################################
+
+libraries:
+  Movies:
+    remove_overlays: true
+    collection_files:
+      - file: config/collections/movies/genres.yml
+      - file: config/collections/movies/studios.yml
+      - file: config/collections/movies/directors.yml
+      - file: config/collections/movies/oscars.yml
+      - file: config/collections/movies/seasonal.yml
+      - file: config/collections/movies/letterboxd.yml
+      # - default: basic
+      # - default: imdb
+    # overlay_files:
+      # - file: config/overlays/movies.yml
+
+  TV Shows:
+    remove_overlays: true
+    collection_files:
+      # - default: basic
+      # - default: imdb
+      # - file: config/collections/tv.yml
+    # overlay_files:
+      # - file: config/overlays/tv.yml
+
+##############################################################
+##                 Playlist Configuration                   ##
+##############################################################
+
+playlist_files:
+  - default: playlist
+    template_variables:
+      libraries: Movies, TV Shows
+
+##############################################################
+##                  General Settings                        ##
+##############################################################
+
+settings:
+  run_order:
+    - operations
+    - metadata
+    - collections
+    - overlays
+
+  # Cache Settings
+  cache: true
+  cache_expiration: 60
+
+  # Asset Settings
+  asset_directory:
+    - config/assets
+  asset_folders: true
+  asset_depth: 0
+  create_asset_folders: false
+  prioritize_assets: false
+  dimensional_asset_rename: false
+  download_url_assets: false
+  show_missing_season_assets: false
+  show_missing_episode_assets: false
+  show_asset_not_needed: true
+
+  # Collection Settings
+  sync_mode: append
+  minimum_items: 1
+  default_collection_order: release
+  delete_below_minimum: true
+  delete_not_scheduled: false
+  run_again_delay: 2
+  missing_only_released: false
+  only_filter_missing: false
+
+  # Display Settings
+  show_unmanaged: true
+  show_unconfigured: true
+  show_filtered: false
+  show_unfiltered: false
+  show_options: true
+  show_missing: true
+  show_missing_assets: true
+  save_report: false
+
+  # Playlist Settings
+  playlist_sync_to_users:
+  playlist_exclude_users:
+  playlist_report: false
+
+  # Other Settings
+  tvdb_language: eng
+  ignore_ids:
+  ignore_imdb_ids:
+  item_refresh_delay: 0
+  verify_ssl: true
+  custom_repo:
+  overlay_artwork_filetype: webp_lossy
+  overlay_artwork_quality: 90
+
+##############################################################
+##                     Webhooks                             ##
+##############################################################
+
+webhooks:
+  changes:
+  delete:
+  error:
+  run_end:
+  run_start:
+  version:
+
+##############################################################
+##                Integration Services                      ##
+##############################################################
+
+# Tautulli
+tautulli:
+  url: http://tautulli:8181
+  apikey: <<TAUTULLI_API_KEY>>
+
+# Notifiarr
+notifiarr:
+  apikey: <<NOTIFIARR_API_KEY>>
+
+# Trakt
+trakt:
+  client_id: <<TRAKT_CLIENT_ID>>
+  client_secret: <<TRAKT_CLIENT_SECRET>>
+  pin:
+  force_refresh: false
+  authorization:
+    access_token: <<TRAKT_ACCESS_TOKEN>>
+    token_type: Bearer
+    expires_in: 604799
+    refresh_token: <<TRAKT_REFRESH_TOKEN>>
+    scope: public
+    created_at: <<TRAKT_CREATED_AT>>
+
+# MDBList
+mdblist:
+  apikey: <<MDBLIST_API_KEY>>
+  cache_expiration: 60
+
+##############################################################
+##              Optional Services (Disabled)                ##
+##############################################################
+
+# Gotify
+# gotify:
+#   url: http://192.168.1.12:80
+#   token:
+
+# Ntfy
+# ntfy:
+#   url: http://192.168.1.12:80
+#   token:
+#   topic:
+
+# AniDB
+# anidb:
+#   username:
+#   password:
+#   cache_expiration: 60
+#   client:
+#   language: en
+#   version: 1
+
+# Radarr
+# radarr:
+#   url: http://radarr:7878
+#   token: <<RADARR_TOKEN>>
+#   add_missing: false
+#   add_existing: false
+#   upgrade_existing: false
+#   monitor_existing: false
+#   root_folder_path: /data/media/movies
+#   monitor: true
+#   availability: announced
+#   quality_profile: UHD Bluray + WEB
+#   tag:
+#   search: false
+#   radarr_path:
+#   plex_path:
+#   ignore_cache: false
+
+# Sonarr
+# sonarr:
+#   url: http://sonarr:8989
+#   token: <<SONARR_TOKEN>>
+#   add_missing: false
+#   add_existing: false
+#   upgrade_existing: false
+#   monitor_existing: false
+#   root_folder_path: /data/media/tv
+#   monitor: all
+#   quality_profile: WEB-1080p
+#   language_profile: English
+#   series_type: standard
+#   season_folder: true
+#   tag:
+#   search: false
+#   cutoff_search: false
+#   sonarr_path:
+#   plex_path:
+#   ignore_cache: false

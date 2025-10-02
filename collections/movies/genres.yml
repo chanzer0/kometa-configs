@@ -1,0 +1,592 @@
+templates:
+  Genre:
+    optional:
+      - url_poster
+      - summary
+    imdb_search:
+      type: movie
+      interests: <<interest>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+
+#####################################
+#   Genre Collection Templates      #
+#####################################
+collections:
+  Action:
+    template:
+      name: Genre
+      interest: action
+      url_poster: https://theposterdb.com/api/assets/69195
+      summary: "The action genre features fast-paced, thrilling, and intense sequences of physical feats, combat, and excitement. The characters of these stories are involved in daring and often dangerous situations, requiring them to rely on their physical prowess, skills, and quick thinking to overcome challenges and adversaries."
+
+  Adventure:
+    template:
+      name: Genre
+      interest: adventure
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The adventure genre features exciting journeys, quests, or expeditions undertaken by characters who often face challenges, obstacles, and risks in pursuit of a goal. Adventures can take place in a wide range of settings, from exotic and fantastical locations to historical or even everyday environments."
+
+  Alien Invasion:
+    template:
+      name: Genre
+      interest: alien_invasion
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The alien invasion subgenre features extraterrestrial beings invading Earth. These stories typically depict the arrival of advanced alien civilizations to our planet, often with hostile intentions. The subgenre explores themes of humanity's response to a sudden and unprecedented threat, as well as the potential consequences of interacting with beings from other worlds."
+
+  Animal Adventure:
+    template:
+      name: Genre
+      interest: animal_adventure
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The animal adventure subgenre features stories where animals are the central characters and protagonists in children's and family-oriented content. These stories often follow the animals as they embark on journeys, face challenges, and experience adventures in various settings."
+
+  Animation:
+    template:
+      name: Genre
+      interest: animation
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "Animation is a form of visual storytelling that involves creating visual art and motion through the use of various techniques and technologies. In animation, images are manipulated to create the illusion of movement, bringing characters, objects, and environments to life. Animation can encompass a wide range of styles, themes, and intended audiences, making it a diverse and versatile form of storytelling."
+
+  Artificial Intelligence:
+    template:
+      name: Genre
+      interest: artificial_intelligence
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The artificial intelligence, or A.I., subgenre features the concept of artificial intelligence and its impact on society, humanity, and the future. These stories often focus on the creation, development, and interactions of intelligent machines and raises questions about the ethical, moral, and existential implications of a future where AI plays a significant role."
+
+  Biography:
+    template:
+      name: Genre
+      interest: biography
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The biography, or \"biopic\", is a genre that portrays the life story of a real person, often a notable individual or historical figure. They aim to provide a depiction of the subject's personal history, achievements, challenges, and impact on society."
+
+  Buddy Comedy:
+    template:
+      name: Genre
+      interest: buddy_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The buddy comedy features interactions, misadventures, and camaraderie between two main characters who are often opposites in personality, background, or circumstances. The comedic dynamic arises from their contrasting traits, resulting in humorous situations and often leading to personal growth and deepened friendship. Buddy comedies are known for their witty banter, odd-couple dynamics, and the chemistry between the central characters. These stories are similar to, but distinct from, romantic comedies and buddy cop comedies."
+
+  Buddy Cop:
+    template:
+      name: Genre
+      interest: buddy_cop
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The buddy cop subgenre features two main characters, typically police officers, detectives, or agents with contrasting personalities, who are forced to work together to solve a crime or achieve a common goal. The interactions and dynamics between the two characters, often from different backgrounds or with conflicting approaches to police work, create both humor and tension, resulting in entertaining and action-packed narratives."
+
+  Car Action:
+    template:
+      name: Genre
+      interest: car_action
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The car action subgenre features high-speed car chases, daring stunts, and intense vehicular action sequences. Automobiles take on a central role as characters engage in thrilling pursuits, races, and confrontations involving cars, motorcycles, trucks, and other vehicles."
+
+  Classical Western:
+    template:
+      name: Genre
+      interest: classical_western
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The classical Western subgenre features a portrayal of the American Old West in a romanticized and often idealized manner. These stories typically feature iconic elements of the Wild West, including cowboys, gunfights, rugged landscapes, and themes of honor, justice, and individualism. These films were produced from the early days of cinema up until the late 1960s."
+
+  Comedy:
+    template:
+      name: Genre
+      interest: comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The comedy genre refers to a category of entertainment that aims to amuse and entertain audiences by using humor, wit, and comedic situations. Comedies are created with the primary intention of eliciting laughter and providing lighthearted enjoyment. They encompass a wide range of styles, tones, and themes, appealing to various tastes and audiences."
+
+  Coming-of-Age:
+    template:
+      name: Genre
+      interest: coming_of_age
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The coming-of-age subgenre features personal growth, maturation, and self-discovery of a young protagonist as they navigate the challenges and transitions of adolescence into adulthood. These stories often revolve around characters experiencing pivotal moments, gaining new insights, and learning valuable life lessons as they transition from childhood to maturity."
+
+  Conspiracy Thriller:
+    template:
+      name: Genre
+      interest: conspiracy_thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The conspiracy thriller subgenre features complex plots involving secret schemes, hidden agendas, and intricate conspiracies. These stories combine elements of suspense, mystery, and intrigue to create narratives where characters uncover and attempt to expose hidden truths or sinister plots that are often orchestrated by powerful organizations or individuals."
+
+  Contemporary Western:
+    template:
+      name: Genre
+      interest: contemporary_western
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The contemporary Western subgenre features traditional elements of the classic Western genre in a modern or contemporary setting. These stories often update the Western themes and motifs to address contemporary issues, while still incorporating the iconic elements that define the Western genre, such as landscapes, characters, and themes of morality and justice."
+
+  Cop Drama:
+    template:
+      name: Genre
+      interest: cop_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The cop drama subgenre features law enforcement officers, their work, and the challenges they face while investigating crimes, maintaining order, and upholding the law. Cop dramas often provide a glimpse into the daily lives, moral dilemmas, and personal struggles of police officers as they navigate the complexities of their profession."
+
+  Cozy Mystery:
+    template:
+      name: Genre
+      interest: cozy_mystery
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The cozy mystery subgenre, also known as \"cozies\", features a light-hearted and often charming approach to crime-solving that focuses on puzzle-solving rather than graphic violence or intense suspense. Cozy mysteries typically feature amateur detectives, often in small, close-knit communities or quaint settings, who investigate crimes while maintaining a cozy and comfortable atmosphere."
+
+  Crime:
+    template:
+      name: Genre
+      interest: crime
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The crime genre features criminal activities, investigations, law enforcement, crimes, and the pursuit of justice. Crime stories often revolve around the planning, execution, and consequences of criminal acts, as well as the efforts to solve and prevent such acts. They explore various aspects of criminal behavior, motives, and the moral dilemmas faced by both perpetrators and those seeking to uphold the law."
+
+  Cyber Thriller:
+    template:
+      name: Genre
+      interest: cyber_thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The cyber thriller subgenre features elements of suspense, technology, and intrigue to create narratives that highlight the vulnerabilities and ethical dilemmas of the digital age. These stories often center around high-stakes conflicts involving cybercrime, hacking attacks, digital warfare, and the potential consequences of a hyper-connected world."
+
+  Cyberpunk:
+    template:
+      name: Genre
+      interest: cyberpunk
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The cyberpunk subgenre features high-tech, dystopian futures, advanced technology, and the intersection of human life with powerful corporations and cybernetics. Cyberpunk stories often take place in gritty urban landscapes where advanced technology contrasts with societal decay, and protagonists navigate a world filled with hacking, cybernetic enhancements, and the blurring of boundaries between humans and machines."
+
+  Dark Comedy:
+    template:
+      name: Genre
+      interest: dark_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The dark comedy subgenre, also known as black comedy, combines humor with elements of tragedy, morbidity, or darker themes. Dark comedies often explore serious or taboo subjects, such as death, crime, dysfunction, and societal issues, while infusing these topics with humor to create an unusual and often thought-provoking contrast. The humor in dark comedies is typically edgy, satirical, and often unsettling, challenging traditional comedic norms."
+
+  Dark Fantasy:
+    template:
+      name: Genre
+      interest: dark_fantasy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The dark fantasy subgenre features elements of fantasy combined with darker and more macabre themes. These stories often involves a blend of supernatural elements, magical realms, and horror-inspired elements, creating a unique and often unsettling atmosphere, distinct from traditional high fantasy or light-hearted fairy tales."
+
+  Dark Romance:
+    template:
+      name: Genre
+      interest: dark_romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The dark romance subgenre features themes of love, desire, and relationships within a context that is often intense, mysterious, and sometimes unsettling. Dark romance stories typically delve into darker aspects of human emotions, psychology, and relationships, often incorporating elements of danger and suspense."
+
+  Disaster:
+    template:
+      name: Genre
+      interest: disaster
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The disaster subgenre features narratives where characters must confront and survive catastrophic and often life-threatening events. These events can range from natural disasters like earthquakes, tsunamis, and hurricanes to man-made disasters like terrorist attacks, nuclear accidents, and plane crashes."
+
+  Docudrama:
+    template:
+      name: Genre
+      interest: docudrama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The docudrama subgenre features dramatized re-enactments of actual events, often from recent history. Docudramas aim to provide a compelling and engaging portrayal of real-life situations while maintaining some of the narrative and emotional elements found in fictional dramas."
+
+  Documentary:
+    template:
+      name: Genre
+      interest: documentary
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The documentary is a form of non-fiction storytelling that aims to present factual information, insights, and perspectives on real-world subjects, events, issues, or people. Documentaries can cover a wide range of topics, including history, science, culture, social issues, nature, biographies, and more."
+
+  Drama:
+    template:
+      name: Genre
+      interest: drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The drama genre is a broad category that features stories portraying human experiences, emotions, conflicts, and relationships in a realistic and emotionally impactful way. Dramas delve into the complexities of human life, often exploring themes of love, loss, morality, societal issues, personal growth, with the aim to evoke an emotional response from the audience by presenting relatable and thought-provoking stories."
+
+  Drug Crime:
+    template:
+      name: Genre
+      interest: drug_crime
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The drug crime subgenre features criminal activities related to illegal drugs, drug trafficking, drug abuse, and the efforts of law enforcement to combat the drug trade. These narratives often explore the consequences of drug-related criminal behavior, the impact on individuals and communities, and the challenges faced by those seeking to bring criminals to justice."
+
+  Dystopian Sci-Fi:
+    template:
+      name: Genre
+      interest: dystopian_sci_fi
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The dystopian sci-fi subgenre features worlds characterized by extreme social, political, and environmental challenges and focuses on the negative aspects of humanity's future. In these stories, societies have deteriorated into oppressive, nightmarish, or dysfunctional states."
+
+  Epic:
+    template:
+      name: Genre
+      interest: epic
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The epic subgenre features grand and sweeping stories often set against significant historical, cultural, or societal backdrops. Epic dramas are characterized by their scope, scale, and often lengthy runtime, as they aim to capture the grandeur of human experiences, events, and emotions."
+
+  Fairy Tale:
+    template:
+      name: Genre
+      interest: fairy_tale
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The fairy tale subgenre features narratives featuring magical and fantastical elements, often focusing on themes of morality, wonder, and the triumph of good over evil. Fairy tales are usually characterized by their timeless quality, enchanting settings, and archetypal characters."
+
+  Family:
+    template:
+      name: Genre
+      interest: family
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The family genre features stories specifically created to be suitable for a wide range of age groups within a family. Family-oriented content is designed to be enjoyed by both children and adults, often providing entertainment that is wholesome, relatable, and appropriate for all members of a family to watch or experience together."
+
+  Fantasy:
+    template:
+      name: Genre
+      interest: fantasy
+      url_poster: https://theposterdb.com/api/assets/69210
+      summary: "The fantasy genre features imaginative and often magical worlds, characters, and events. It explores realms beyond the boundaries of reality, featuring elements such as magic, mythical creatures, supernatural powers, and fantastical settings. These stories can take place in entirely fictional worlds or blend fantastical elements with real-world settings."
+
+  Farce:
+    template:
+      name: Genre
+      interest: farce
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The farce subgenre features exaggerated situations, slapstick humor, mistaken identities, and chaotic, rapid-fire events. Farces are known for their absurd and over-the-top comedic elements, often involving misunderstandings, physical comedy, and improbable scenarios."
+
+  Feel-Good Romance:
+    template:
+      name: Genre
+      interest: feel_good_romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The feel-good romance subgenre features heartwarming and uplifting romantic relationships. These stories are designed to evoke positive emotions and leave audiences with a sense of happiness, satisfaction, and joy. They prioritize light-heartedness, humor, and the development of a positive and affirming romantic connection."
+
+  Film Noir:
+    template:
+      name: Genre
+      interest: film_noir
+      url_poster: https://theposterdb.com/api/assets/47380
+      summary: "The film noir subgenre emerged in the 1940s and 1950s and is characterized by its dark, moody atmosphere, intricate plots, morally ambiguous characters, and distinctive visual style. These stories often depict crime, mystery, and psychological drama with a strong emphasis on shadows, contrasts, and visual storytelling techniques. The term \"film noir\" is French for \"black film.\""
+
+  Gangster:
+    template:
+      name: Genre
+      interest: gangster
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The gangster subgenre features the perspectives of characters involved in criminal organizations. These stories typically center on the tragic rise and fall of an antihero in their pursuit of wealth, power, and status."
+
+  Heist:
+    template:
+      name: Genre
+      interest: heist
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The heist subgenre features meticulously planned and executed thefts, typically involving valuable objects, money, or high-stakes targets. Heist stories often center on a group of skilled individuals who collaborate to pull off a complex and often daring robbery, showcasing their expertise, strategy, and resourcefulness."
+
+  History:
+    template:
+      name: Genre
+      interest: history
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The history genre features recounting and analyzing past events, societies, cultures, and historical figures. This genre aims to provide insights into the development of civilizations, the causes and consequences of historical events, and the impact of individuals and ideas on the course of history."
+
+  Holiday:
+    template:
+      name: Genre
+      interest: holiday
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The holiday genre features winter holidays, such as Christmas, Thanksgiving, Hanukkah, New Year's Eve, or other cultural and religious celebrations. These stories often capture the spirit, traditions, and emotions associated with these special times, making them ideal for seasonal viewing. The holiday genre can further branch into subgenres like holiday comedy, holiday romance, and holiday family."
+
+  Holiday Animation:
+    template:
+      name: Genre
+      interest: holiday_animation
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The holiday animation subgenre features animated stories that focus on winter holiday themes, traditions, and celebrations. These stories use animation techniques including hand-drawn animation, computer animation, and stop motion animation to bring festive stories to life, often targeting audiences of all ages."
+
+  Holiday Family:
+    template:
+      name: Genre
+      interest: holiday_family
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The holiday family subgenre features themes related to the holidays, with a focus on family dynamics, cultural traditions, and the magic of the holiday season. These films are often heartwarming, light-hearted, and family-friendly as they capture the spirit of various winter holidays, such as Christmas, Thanksgiving, Hanukkah, New Year's Eve, or other cultural and religious celebrations."
+
+  Horror:
+    template:
+      name: Genre
+      interest: horror
+      url_poster: https://theposterdb.com/api/assets/69213
+      summary: "The horror genre features stories that aim to elicit fear, suspense, and a sense of dread in its audience. Horror stories often explore themes related to the unknown, the supernatural, and the macabre, and they frequently evoke strong emotional reactions such as anxiety, terror, and unease."
+
+  Motorsport:
+    template:
+      name: Genre
+      interest: motorsport
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The motorsport subgenre features the world of motorsports, particularly various forms of racing involving motor vehicles such as cars, motorcycles, and other racing machines. These stories capture the excitement, speed, and competition of motor racing events, as well as the personal journeys of racers, the challenges they face, and the camaraderie among teams."
+
+  Music:
+    template:
+      name: Genre
+      interest: music
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The music genre features stories showcasing musical performances, music-related documentaries and recordings of live concerts and music festivals."
+
+  Musical:
+    template:
+      name: Genre
+      interest: musical
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The musical genre features stories that combine music, singing, dancing, acting, and often spoken dialogue to tell a story or convey a narrative. Musicals incorporate various elements of drama, music, and choreography to create a cohesive theatrical experience that engages audiences on multiple levels."
+
+  Mystery:
+    template:
+      name: Genre
+      interest: mystery
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The mystery genre features the investigation and solving of a puzzle, typically a crime or an enigmatic event. Mysteries are known for their suspenseful narratives, intricate plots, and the challenge they present to readers or viewers to piece together clues and solve the central mystery alongside the characters."
+
+  Period Drama:
+    template:
+      name: Genre
+      interest: period_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The period drama subgenre transports audiences to the past, immersing them in historical contexts and offering insights into the lives, relationships, and challenges of characters from different time periods."
+
+  Political Drama:
+    template:
+      name: Genre
+      interest: political_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The political drama subgenre features the intricacies of political power, government institutions, political conflicts, and the individuals involved in the political process. These dramas often explore themes of ambition, corruption, ethical dilemmas, and the impact of political decisions on society and individuals."
+
+  Political Thriller:
+    template:
+      name: Genre
+      interest: political_thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The political thriller subgenre features political intrigue, power struggles, and the complex relationships between governments, individuals, and institutions. These stories often involve espionage, conspiracies, and high-stakes conflicts that highlight the inner workings of political systems and the impact of decisions on society and individuals."
+
+  Quest:
+    template:
+      name: Genre
+      interest: quest
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The quest subgenre features characters who embark on journeys with a clear and often epic objective or goal. These quests drive the narrative forward and provide a structured framework for the characters to encounter challenges, obstacles, and personal growth as they strive to achieve their mission."
+
+  Psychological Drama:
+    template:
+      name: Genre
+      interest: psychological_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The psychological drama subgenre features intricate workings of the human mind, emotions, and psychological states. These dramas delve into characters' inner thoughts, perceptions, motivations, and often involve complex narratives and emotional depth, aiming to engage the audience's intellect and emotions simultaneously."
+
+  Psychological Horror:
+    template:
+      name: Genre
+      interest: psychological_horror
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The psychological horror subgenre features psychological tension, fear, and suspense to evoke feelings of dread and unease in the audience. Rather than relying solely on graphic violence or jump scares, psychological horror focuses on the psychological and emotional experiences of characters, often exploring their inner fears, anxieties, and perceptions."
+
+  Psychological Thriller:
+    template:
+      name: Genre
+      interest: psychological_thriller
+      url_poster: https://theposterdb.com/api/assets/331952
+      summary: "The psychological thriller subgenre features the psychological and emotional states of characters, as well as the tension and suspense created through their mental and emotional experiences. These stories often involve intricate plots, complex characters, and situations that challenge the perceptions and sanity of the protagonists."
+
+  Raunchy Comedy:
+    template:
+      name: Genre
+      interest: raunchy_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The raunchy comedy subgenre uses explicit, often crude and vulgar, humor to create laughter. Raunchy comedies push the boundaries of traditional comedic norms by incorporating explicit language, sexual content, and taboo subjects for comedic effect."
+
+  Romance:
+    template:
+      name: Genre
+      interest: romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The romance genre features the theme of romantic relationships and emotional connections between characters. These stories focus on the development of love, desire, and intimacy between protagonists, often exploring the challenges, conflicts, and triumphs that arise in their relationships."
+
+  Romantic Comedy:
+    template:
+      name: Genre
+      interest: romantic_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The romantic comedy subgenre, also known as \"rom-com\", feature romantic relationships and interactions between characters while incorporating elements of humor and comedic situations. These stories blend the emotional journey of falling in love with lighthearted and funny scenarios, creating an entertaining and feel-good experience for the audience."
+
+  Satire:
+    template:
+      name: Genre
+      interest: satire
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The satire subgenre uses humor, irony, exaggeration, and parody to critique and comment on various aspects of society, culture, politics, institutions, and human behavior. Satires aim to provoke thought, highlight absurdities, and expose hypocrisy by presenting familiar situations in a distorted or exaggerated manner. They entertain while also providing social commentary and encouraging viewers to reflect on the subjects being criticized."
+
+  Sci-Fi:
+    template:
+      name: Genre
+      interest: sci_fi
+      url_poster: https://theposterdb.com/api/assets/69223
+      summary: "The sci-fi genre, short for science fiction, features imaginative and futuristic concepts that are often rooted in scientific principles, technology, and possibilities. These stories delve into \"what if\" questions and can serve as a platform to address contemporary social, political, and ethical issues by projecting them onto future or alternate settings."
+
+  Serial Killer:
+    template:
+      name: Genre
+      interest: serial_killer
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The serial killer subgenre features stories involving serial killers - individuals who commit a series of murders over a period of time, often with a distinct modus operandi or pattern. These stories delve into the psychology of both the killer and the individuals or law enforcement officials attempting to apprehend them."
+
+  Short:
+    template:
+      name: Genre
+      interest: short
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The short form refers to creative works characterized by their brevity and concise storytelling. Unlike full-length feature films, short films have a running time of less than 45 minutes, while TV shorts have a running time of less than 22 minutes."
+
+  Slasher Horror:
+    template:
+      name: Genre
+      interest: slasher_horror
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The slasher horror subgenre features a distinctive formula of violence, suspense, and a masked or anonymous killer who systematically stalks and murders victims. Slasher stories are known for their intense and graphic scenes of violence, particularly focused on the act of murder, and they often incorporate elements of mystery and survival."
+
+  Slice of Life:
+    template:
+      name: Genre
+      interest: slice_of_life
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "Slice of life is a subgenre of Japanese animation that portrays everyday life, often without a central plot or overarching narrative. Instead, slice of life anime captures the ordinary experiences, interactions, and emotions of its characters, offering a glimpse into their daily routines and struggles."
+
+  Space Sci-Fi:
+    template:
+      name: Genre
+      interest: space_sci_fi
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The space sci-fi subgenre features stories set primarily in outer space or involving space travel, exploration, and interstellar adventures. Space sci-fi often emphasizes the wonders and challenges of space travel, as well as the exploration of unknown frontiers, advanced technology, and encounters with extraterrestrial life."
+
+  Spaghetti Western:
+    template:
+      name: Genre
+      interest: spaghetti_western
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The spaghetti Western subgenre, primarily produced by Italian filmmakers and filmed in Europe in the mid-20th century, features a distinctive style and unique approach to the traditional Western genre. They are often characterized by their gritty and stylized visuals, unconventional storytelling, and use of Italian filmmakers, actors, and locations."
+
+  Sport:
+    template:
+      name: Genre
+      interest: sport
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The sport genre features the world of sports, capturing the excitement, competition, and personal journeys of athletes, coaches, and teams. The stories cover a wide range of sports and activities, each with its own unique characteristics and themes."
+
+  Spy:
+    template:
+      name: Genre
+      interest: spy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The spy subgenre features espionage, covert operations, and intelligence activities. Characters often engage in high-stakes missions, infiltration, and intricate plots that involve espionage tactics, gadgets, and secret identities."
+
+  Steampunk:
+    template:
+      name: Genre
+      interest: steampunk
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The steampunk subgenre features a combination of Victorian-era technology with imaginative and often anachronistic twists. It envisions an alternate history or future where steam power, clockwork mechanisms, and other technologies from the 19th century have evolved in unusual and fantastical ways."
+
+  Superhero:
+    template:
+      name: Genre
+      interest: superhero
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The superhero subgenre features costumed crime fighters with extraordinary abilities or powers who use them to fight against villains and protect the innocent. They often combine high-energy action sequences with themes of heroism, morality, and the struggle between good and evil."
+
+  Survival:
+    template:
+      name: Genre
+      interest: survival
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The survival subgenre features narratives in which characters are placed in extreme and challenging situations where their primary goal is to survive against all odds. These situations can range from being stranded in the wilderness to facing natural disasters, natural accidents, or other life-threatening circumstances caused by their environment. Survival stories emphasize the characters' resourcefulness, resilience, and ability to adapt to their surroundings."
+
+  Suspense Mystery:
+    template:
+      name: Genre
+      interest: suspense_mystery
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The suspense mystery subgenre features a narrative that keeps viewers on the edge of their seats while they unravel a central mystery. In these stories, the tension and anticipation are heightened as the characters investigate a perplexing situation, often involving danger, unexpected twists, and the gradual revelation of secrets."
+
+  Teen Adventure:
+    template:
+      name: Genre
+      interest: teen_adventure
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The teen adventure subgenre features narratives centered around teenage protagonists who embark on journeys, quests, or adventures that lead them to self-discovery, personal growth, and often unexpected challenges. These stories are targeted toward a teenage audience and often explore themes relevant to adolescence, such as friendship, identity, and empowerment."
+
+  Teen Comedy:
+    template:
+      name: Genre
+      interest: teen_comedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The teen comedy subgenre features comedy that is specifically targeted toward a teenage audience. These comedies typically revolve around the lives, experiences, and challenges of teenagers, often exploring themes related to high school, friendship, romance, identity, and the ups and downs of adolescence."
+
+  Teen Drama:
+    template:
+      name: Genre
+      interest: teen_drama
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The teen drama subgenre features stories specifically aimed at a teenage audience. These dramas typically focus on the lives, relationships, challenges, and experiences of teenagers and young adults. They often explore themes of identity, friendship, romance, family dynamics, and personal growth, catering to the interests and concerns of their target demographic."
+
+  Teen Romance:
+    template:
+      name: Genre
+      interest: teen_romance
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The teen romance subgenre features romantic relationships involving teenagers or young adults. These stories revolve around the romantic experiences, emotions, and challenges faced by young characters as they navigate the complexities of first love and relationships."
+
+  Thriller:
+    template:
+      name: Genre
+      interest: thriller
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The thriller genre features suspense, tension, and excitement. These stories are known for keeping audiences on the edge of their seats and delivering intense emotional experiences by revolving around high-stakes situations, dangerous conflicts, and the constant anticipation of unexpected events."
+
+  Time Travel:
+    template:
+      name: Genre
+      interest: time_travel
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The time travel subgenre features traveling backward or forward in time, often resulting in characters encountering alternate timelines, paradoxes, and the potential to alter history. These stories delve into the complexities of causality, the nature of reality, and the philosophical implications of manipulating time."
+
+  Tragedy:
+    template:
+      name: Genre
+      interest: tragedy
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The tragedy subgenre features stories characterized by sorrowful events, unfortunate circumstances, and often a sense of inevitable and irreversible loss or downfall. They evoke deep emotions and can explore themes of human suffering, fate, moral dilemmas, and the complexity of human nature."
+
+  True Crime:
+    template:
+      name: Genre
+      interest: true_crime
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The true crime subgenre features real-life criminal cases, investigations, trials, and events. The stories are based on actual events and real individuals, often focusing on notorious crimes, criminal figures, and the justice system."
+
+  War:
+    template:
+      name: Genre
+      interest: war
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The war genre features armed conflicts, both historical and fictional, and the experiences of individuals and groups involved in warfare. This genre explores the physical, emotional, and moral challenges faced by soldiers, civilians, and others affected by war."
+
+  Whodunnit:
+    template:
+      name: Genre
+      interest: whodunnit
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The whodunit subgenre, derived from the question \"Who [has] done it?\", features the investigation of a crime with an emphasis on revealing the criminal. Whodunit mysteries provide viewers the clues to the case, challenging them to engage in detective work alongside the characters and deduce the identity of the perpetrator before the reveal."
+
+  Zombie Horror:
+    template:
+      name: Genre
+      interest: zombie_horror
+      # url_poster: https://theposterdb.com/api/assets/POSTER_ID
+      summary: "The zombie horror subgenre features zombies, reanimated corpses, as central figures of fear and terror. The subgenre often explores themes of survival, societal breakdown, and can serve as a metaphor for societal anxieties, consumerism, conformity, and the dehumanizing effects of mass culture."

@@ -1,0 +1,50 @@
+templates:
+  Seasonal:
+    optional:
+      - trakt_list
+      - letterboxd_list
+      - imdb_list
+      - url_poster
+      - summary
+    trakt_list: <<trakt_list>>
+    letterboxd_list: <<letterboxd_list>>
+    imdb_list: <<imdb_list>>
+    url_poster: <<url_poster>>
+    summary: <<summary>>
+    sort_title: "<<collection_name>>"
+    collection_mode: hide
+    schedule: daily
+
+
+#####################################
+#  Seasonal Collection Templates   #
+#####################################
+collections:
+  Christmas:
+    template:
+      name: Seasonal
+      trakt_list:
+        - https://trakt.tv/users/lish408/lists/rotten-tomatoes-the-best-christmas-movies-of-all-time?sort=released,desc
+        - https://trakt.tv/users/triadcool/lists/christmas?sort=released,desc
+        - https://trakt.tv/users/tiff31/lists/christmas_tree-christmas?sort=released,desc
+        - https://trakt.tv/users/hdlists/lists/christmas-movies?sort=released,desc
+      url_poster: https://theposterdb.com/api/assets/223925
+      summary: A festive collection of Christmas movies celebrating the magic, joy, and heartwarming spirit of the holiday season.
+    visible_home: range(12/01-12/31)
+    visible_shared: range(12/01-12/31)
+
+  Halloween:
+    template:
+      name: Seasonal
+      trakt_list:
+        - https://trakt.tv/users/madmapper/lists/halloween?sort=released,desc
+        - https://trakt.tv/users/triadcool/lists/halloween?sort=released,desc
+        - https://trakt.tv/users/abbelea/lists/tv-movies-this-is-halloween-halloween-halloween?sort=released,desc
+        - https://trakt.tv/users/hdlists/lists/the-top-100-halloween-movies-of-all-time?sort=released,desc
+        - https://trakt.tv/users/roswellgeek/lists/halloween?sort=released,desc
+        - https://trakt.tv/users/madmapper/lists/halloween?sort=released,desc
+      # letterboxd_list: https://letterboxd.com/USERNAME/list/LIST_NAME
+      url_poster: https://theposterdb.com/api/assets/422861
+      summary: A spooky collection of Halloween movies featuring ghosts, monsters, and all things that go bump in the night.
+    visible_home: range(10/01-10/31)
+    visible_shared: range(10/01-10/31)
